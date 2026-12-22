@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CueCard Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fbfbf9; --fg: #1d1f1c; --dim: #5d625a; --line: #d9dcd4; --link: #146b2a; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1a1c1a; --fg: #e8eae5; --dim: #a5aaa0; --line: #3a3e39; --link: #7fdc8f; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 system-ui, -apple-system, "Noto Sans", "Noto Sans KR", "Noto Sans JP", "Noto Sans SC", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 72px; }
+  nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0 0 28px; }
+  nav a { padding: 10px 0; }
+  a { color: var(--link); }
+  h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 4px; }
+  h2 { font-size: 1.08rem; margin: 28px 0 6px; }
+  .date { color: var(--dim); margin: 0 0 18px; }
+  article + article { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 40px; }
+  ul { padding-left: 1.2em; margin: 6px 0; }
+  li { margin: 5px 0; }
+  .wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .94rem; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); }
+  th { color: var(--dim); font-weight: 600; }
+  th:first-child, td:first-child { min-width: 7.5em; }
+  code { font-size: .88em; overflow-wrap: anywhere; }
+  :lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Language"><a href="#en">English</a><a href="#ko" lang="ko">한국어</a><a href="#zh" lang="zh">中文</a><a href="#ja" lang="ja">日本語</a></nav>
+
+<article id="en" lang="en">
+<h1>CueCard Privacy Policy</h1>
+<p class="date">Effective 22 December 2026 · CueCard (io.github.yuncass.cuecard), a plugin for Even G2 by yuncass</p>
+<p>CueCard has no server of its own. The developer receives no audio, text, API keys or usage data from you, and the app contains no ads, analytics or tracking. Speech and text go straight from your phone to the services you choose, using your own API keys.</p>
+<h2>Permissions</h2>
+<ul>
+<li><strong>Glasses microphone</strong> (<code>g2-microphone</code>): hears the other person, and what you say while holding the temple or ring, so that it can be transcribed and translated.</li>
+<li><strong>Phone microphone</strong> (<code>phone-microphone</code>): used instead of the glasses microphone, and only if you choose it in Advanced settings.</li>
+<li><strong>Network</strong> (<code>network</code>): sends speech and text to the services in the table below. The app connects to nothing else.</li>
+</ul>
+<p>The microphone is used only while CueCard is listening. While CueCard is open on the glasses, listening may continue when you lock the phone or use another app. Choose Pause listening in the glasses menu to stop it, or double tap to exit. It also pauses by itself after 10 minutes without conversation.</p>
+<h2>What is sent, and where</h2>
+<div class="wrap"><table>
+<tr><th>Service</th><th>Address</th><th>What it receives</th></tr>
+<tr><td>Google Gemini<br>(default for speech-to-text)</td><td><code>generativelanguage.googleapis.com</code></td><td>Recorded speech. Also text, if you choose Gemini for translation.</td></tr>
+<tr><td>Anthropic Claude<br>(default for translation)</td><td><code>api.anthropic.com</code></td><td>Transcribed text and the recent turns of the conversation. No audio.</td></tr>
+<tr><td>OpenAI<br>(only if you choose it)</td><td><code>api.openai.com</code></td><td>Recorded speech, text, or both, depending on what you chose it for.</td></tr>
+</table></div>
+<p>In automatic mode, all speech the microphone picks up is sent, including people nearby. With "Tap to translate", speech you do not tap is not sent, with a few exceptions listed in the app under Settings (for example, checking for a short time whether you read your sentence aloud).</p>
+<p>Each service handles this data under its own terms and your plan with it:</p>
+<ul>
+<li><a href="https://ai.google.dev/gemini-api/terms">Google: Gemini API Additional Terms</a>. With a free (unpaid) key, Google may use the content to improve its products, and human reviewers may see it. Use a key with billing turned on. In the EEA, the UK and Switzerland only such keys are allowed.</li>
+<li><a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">Anthropic: use of API data</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI: data controls for the API</a></li>
+</ul>
+<h2>What stays on your phone</h2>
+<ul>
+<li>Settings and API keys.</li>
+<li>Conversation history as text: the latest 50 files. You can turn this off in Settings.</li>
+</ul>
+<p>These are kept in the Even Realities app's storage for CueCard (or in the plugin page's own storage if that fails) and are not encrypted by CueCard. Audio is never saved. The log on the phone page is kept in memory and disappears when the app closes.</p>
+<h2>Deleting your data</h2>
+<ul>
+<li>Delete single files or everything under Conversation history.</li>
+<li>To remove your keys, clear the key fields and save. To revoke a key, delete it in the console of the service that issued it.</li>
+<li>For data already sent to a service, use that service's own controls.</li>
+</ul>
+<h2>Other people's speech</h2>
+<p>CueCard processes the words of people you talk with and may pick up people nearby. Tell them you are using it, and follow the rules on recording and consent where you are.</p>
+<h2>Age</h2>
+<p>CueCard is for adults. The Gemini API may be used only by people aged 18 or over.</p>
+<h2>Changes and contact</h2>
+<p>Changes are published on this page with a new date. For questions, use the developer contact on CueCard's Even Hub page or <a href="https://github.com/yuncass">github.com/yuncass</a>.</p>
+</article>
+
+<article id="ko" lang="ko">
+<h1>CueCard 개인정보 처리방침</h1>
+<p class="date">시행일 2026년 12월 22일 · CueCard(io.github.yuncass.cuecard), yuncass가 만든 Even G2 플러그인</p>
+<p>CueCard에는 자체 서버가 없습니다. 개발자는 소리, 글, API 키, 사용 기록을 받지 않으며, 앱에 광고·분석·추적 기능이 없습니다. 말소리와 글은 사용자의 API 키로 폰에서 사용자가 고른 서비스로 바로 갑니다.</p>
+<h2>권한</h2>
+<ul>
+<li><strong>글라스 마이크</strong>(<code>g2-microphone</code>): 상대방의 말과, 안경다리나 링을 꾹 누른 채 한 내 말을 받아 적고 번역하려고 듣습니다.</li>
+<li><strong>폰 마이크</strong>(<code>phone-microphone</code>): 고급 설정에서 고를 때만 글라스 마이크 대신 씁니다.</li>
+<li><strong>네트워크</strong>(<code>network</code>): 아래 표의 서비스로 말소리와 글을 보냅니다. 그 밖의 곳에는 연결하지 않습니다.</li>
+</ul>
+<p>마이크는 CueCard가 듣는 동안에만 씁니다. 글라스에 CueCard가 떠 있으면 폰을 잠그거나 다른 앱을 써도 듣기가 이어질 수 있습니다. 멈추려면 글라스 메뉴에서 '듣기 멈추기'를 고르고, 끝내려면 두 번 탭하세요. 10분 동안 대화가 없으면 저절로 멈춥니다.</p>
+<h2>무엇을 어디로 보내나</h2>
+<div class="wrap"><table>
+<tr><th>서비스</th><th>주소</th><th>받는 것</th></tr>
+<tr><td>Google Gemini<br>(받아쓰기 기본)</td><td><code>generativelanguage.googleapis.com</code></td><td>녹음한 말소리. 번역도 Gemini로 고르면 글도.</td></tr>
+<tr><td>Anthropic Claude<br>(번역 기본)</td><td><code>api.anthropic.com</code></td><td>받아 적은 글과 최근 대화 내용. 소리는 보내지 않음.</td></tr>
+<tr><td>OpenAI<br>(고른 때만)</td><td><code>api.openai.com</code></td><td>무엇에 쓰도록 골랐는지에 따라 말소리, 글, 또는 둘 다.</td></tr>
+</table></div>
+<p>자동 번역에서는 마이크에 들린 말을 주변 사람의 말까지 모두 보냅니다. '탭할 때만 번역'에서는 탭하지 않은 말을 보내지 않습니다. 다만 몇 가지 예외가 있고, 앱의 설정에 적혀 있습니다(예: 내 문장을 소리 내 읽었는지 잠시 확인).</p>
+<p>각 서비스는 자기 약관과 사용자의 요금제에 따라 이 데이터를 다룹니다.</p>
+<ul>
+<li><a href="https://ai.google.dev/gemini-api/terms">Google: Gemini API 추가 약관</a>. 무료(unpaid) 키로 보낸 내용은 Google이 제품 개선에 쓰고 사람이 검토할 수 있습니다. 결제를 연결한 키를 쓰세요. 유럽경제지역·영국·스위스에서는 그런 키만 쓸 수 있습니다.</li>
+<li><a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">Anthropic: API 데이터의 이용</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI: API 데이터 관리</a></li>
+</ul>
+<h2>폰에 남는 것</h2>
+<ul>
+<li>설정과 API 키.</li>
+<li>글로 된 대화 기록: 최근 50개 파일. 설정에서 끌 수 있습니다.</li>
+</ul>
+<p>Even Realities 앱이 CueCard에 준 저장소에 두며(안 되면 플러그인 페이지의 저장소), CueCard가 따로 암호화하지는 않습니다. 녹음은 저장하지 않습니다. 폰 화면의 로그는 메모리에만 있고 앱을 닫으면 사라집니다.</p>
+<h2>지우기</h2>
+<ul>
+<li>대화 기록에서 파일 하나씩 또는 모두 지울 수 있습니다.</li>
+<li>키를 지우려면 키 칸을 비우고 저장하세요. 키를 못 쓰게 하려면 발급한 서비스의 콘솔에서 지우세요.</li>
+<li>이미 서비스로 보낸 데이터는 그 서비스의 관리 기능을 쓰세요.</li>
+</ul>
+<h2>다른 사람의 말</h2>
+<p>CueCard는 대화 상대의 말을 다루고, 주변 사람의 말도 들을 수 있습니다. 쓰고 있다고 알려 주고, 있는 곳의 녹음·동의 규정을 지키세요.</p>
+<h2>나이</h2>
+<p>CueCard는 성인용입니다. Gemini API는 18세 이상만 쓸 수 있습니다.</p>
+<h2>변경과 문의</h2>
+<p>바뀐 내용은 새 날짜와 함께 이 페이지에 올립니다. 문의는 CueCard의 Even Hub 페이지에 있는 개발자 연락처나 <a href="https://github.com/yuncass">github.com/yuncass</a>로 해 주세요.</p>
+</article>
+
+<article id="zh" lang="zh">
+<h1>CueCard 隐私政策</h1>
+<p class="date">2026年12月22日起生效 · CueCard（io.github.yuncass.cuecard），由 yuncass 开发的 Even G2 插件</p>
+<p>CueCard 没有自己的服务器。开发者不会收到您的声音、文字、API 密钥或使用数据，应用中也没有广告、分析或跟踪功能。语音和文字使用您自己的 API 密钥，从手机直接发送到您选择的服务。</p>
+<h2>权限</h2>
+<ul>
+<li><strong>眼镜麦克风</strong>（<code>g2-microphone</code>）：听取对方的话，以及您按住镜腿或戒指时说的话，用于转写和翻译。</li>
+<li><strong>手机麦克风</strong>（<code>phone-microphone</code>）：仅当您在高级设置中选择时，代替眼镜麦克风使用。</li>
+<li><strong>网络</strong>（<code>network</code>）：将语音和文字发送到下表中的服务，不连接其他任何地方。</li>
+</ul>
+<p>麦克风只在 CueCard 聆听时使用。只要眼镜上开着 CueCard，锁定手机或使用其他应用时聆听也可能继续。要停止，请在眼镜菜单中选择“暂停聆听”；要退出，请双击。10 分钟没有对话时会自动暂停。</p>
+<h2>发送什么、发送到哪里</h2>
+<div class="wrap"><table>
+<tr><th>服务</th><th>地址</th><th>接收的内容</th></tr>
+<tr><td>Google Gemini<br>（默认语音转文字）</td><td><code>generativelanguage.googleapis.com</code></td><td>录制的语音。如果翻译也选择 Gemini，还包括文字。</td></tr>
+<tr><td>Anthropic Claude<br>（默认翻译）</td><td><code>api.anthropic.com</code></td><td>转写的文字和最近的对话内容。不发送声音。</td></tr>
+<tr><td>OpenAI<br>（仅在您选择时）</td><td><code>api.openai.com</code></td><td>根据您选择的用途，接收语音、文字或两者。</td></tr>
+</table></div>
+<p>在自动翻译模式下，麦克风听到的所有话都会发送，包括周围的人说的话。在“轻点才翻译”模式下，您没有轻点的话不会发送，但有少数例外，已在应用的设置中列出（例如短时间内确认您是否读出了自己的句子）。</p>
+<p>各服务按照自己的条款和您的套餐处理这些数据：</p>
+<ul>
+<li><a href="https://ai.google.dev/gemini-api/terms">Google：Gemini API 附加条款</a>。使用免费（unpaid）密钥时，Google 可能将内容用于改进产品，并可能由人工查看。请使用已开通结算的密钥。在欧洲经济区、英国和瑞士，只允许使用这种密钥。</li>
+<li><a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">Anthropic：API 数据的使用</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI：API 数据管理</a></li>
+</ul>
+<h2>保存在手机上的内容</h2>
+<ul>
+<li>设置和 API 密钥。</li>
+<li>文字形式的对话记录：最近 50 个文件。可在设置中关闭。</li>
+</ul>
+<p>这些内容保存在 Even Realities 应用为 CueCard 提供的存储中（如果失败，则保存在插件页面的存储中），CueCard 不另行加密。不保存录音。手机页面上的日志只存在于内存中，关闭应用后消失。</p>
+<h2>删除数据</h2>
+<ul>
+<li>可在对话记录中逐个删除或全部删除。</li>
+<li>要删除密钥，请清空密钥栏并保存。要作废密钥，请在签发该密钥的服务控制台中删除。</li>
+<li>对于已发送到服务的数据，请使用该服务自己的管理功能。</li>
+</ul>
+<h2>他人的话</h2>
+<p>CueCard 会处理与您交谈的人的话，也可能听到周围的人说话。请告知对方您正在使用，并遵守当地关于录音和同意的规定。</p>
+<h2>年龄</h2>
+<p>CueCard 面向成年人。Gemini API 仅限年满 18 岁的人使用。</p>
+<h2>变更与联系</h2>
+<p>变更会以新的日期发布在本页面。如有疑问，请使用 CueCard 的 Even Hub 页面上的开发者联系方式，或访问 <a href="https://github.com/yuncass">github.com/yuncass</a>。</p>
+</article>
+
+<article id="ja" lang="ja">
+<h1>CueCard プライバシーポリシー</h1>
+<p class="date">2026年12月22日 施行 · CueCard（io.github.yuncass.cuecard）、yuncassが開発したEven G2用プラグイン</p>
+<p>CueCardに独自のサーバーはありません。音声、文字、APIキー、利用状況を開発者が受け取ることはなく、広告・分析・追跡の機能もありません。音声と文字は、ご自身のAPIキーを使って、スマホから選んだサービスへ直接送られます。</p>
+<h2>権限</h2>
+<ul>
+<li><strong>グラスのマイク</strong>（<code>g2-microphone</code>）：相手の言葉と、テンプルやリングを長押ししている間の自分の言葉を聞き取り、文字起こしと翻訳に使います。</li>
+<li><strong>スマホのマイク</strong>（<code>phone-microphone</code>）：詳細設定で選んだときだけ、グラスのマイクの代わりに使います。</li>
+<li><strong>ネットワーク</strong>（<code>network</code>）：下の表のサービスへ音声と文字を送ります。それ以外には接続しません。</li>
+</ul>
+<p>マイクはCueCardが聞き取っている間だけ使います。グラスにCueCardが表示されている間は、スマホをロックしたり他のアプリを使ったりしても聞き取りが続くことがあります。止めるにはグラスのメニューで「聞き取りを停止」を選び、終了するには2回タップしてください。10分間会話がなければ自動で止まります。</p>
+<h2>何をどこへ送るか</h2>
+<div class="wrap"><table>
+<tr><th>サービス</th><th>アドレス</th><th>受け取るもの</th></tr>
+<tr><td>Google Gemini<br>（文字起こしの既定）</td><td><code>generativelanguage.googleapis.com</code></td><td>録音した音声。翻訳にもGeminiを選ぶと文字も。</td></tr>
+<tr><td>Anthropic Claude<br>（翻訳の既定）</td><td><code>api.anthropic.com</code></td><td>書き起こした文字と最近の会話。音声は送りません。</td></tr>
+<tr><td>OpenAI<br>（選んだときだけ）</td><td><code>api.openai.com</code></td><td>選んだ用途に応じて、音声、文字、またはその両方。</td></tr>
+</table></div>
+<p>自動翻訳では、周りの人の声も含め、マイクが拾った言葉をすべて送ります。「タップで翻訳」では、タップしていない言葉は送りません。ただし、いくつか例外があり、アプリの設定に記載しています（例：自分の文を読み上げたかを短時間確認する）。</p>
+<p>各サービスは、それぞれの規約とご利用のプランに従ってこのデータを扱います。</p>
+<ul>
+<li><a href="https://ai.google.dev/gemini-api/terms">Google：Gemini API 追加利用規約</a>。無料（unpaid）のキーで送った内容は、Googleが製品の改善に使い、人が確認することがあります。請求先を設定したキーを使ってください。欧州経済領域・英国・スイスでは、そのキーしか使えません。</li>
+<li><a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">Anthropic：APIデータの利用</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI：APIデータの管理</a></li>
+</ul>
+<h2>スマホに残るもの</h2>
+<ul>
+<li>設定とAPIキー。</li>
+<li>文字による会話の記録：最新50ファイル。設定でオフにできます。</li>
+</ul>
+<p>Even RealitiesアプリがCueCardに割り当てたストレージ（失敗した場合はプラグインページのストレージ）に置き、CueCardによる暗号化はしていません。録音は保存しません。スマホ画面のログはメモリ上だけにあり、アプリを閉じると消えます。</p>
+<h2>削除</h2>
+<ul>
+<li>会話の記録で、1件ずつ、またはすべて削除できます。</li>
+<li>キーを消すには、キーの欄を空にして保存してください。キーを無効にするには、発行したサービスのコンソールで削除してください。</li>
+<li>すでにサービスへ送ったデータは、そのサービスの管理機能をお使いください。</li>
+</ul>
+<h2>ほかの人の言葉</h2>
+<p>CueCardは会話の相手の言葉を扱い、周りの人の声を拾うこともあります。使っていることを伝え、その場所の録音や同意に関する決まりを守ってください。</p>
+<h2>年齢</h2>
+<p>CueCardは成人向けです。Gemini APIは18歳以上の方だけが使えます。</p>
+<h2>変更と問い合わせ</h2>
+<p>変更は新しい日付とともにこのページで公開します。お問い合わせは、CueCardのEven Hubページにある開発者の連絡先、または<a href="https://github.com/yuncass">github.com/yuncass</a>まで。</p>
+</article>
+</main>
+</body>
+</html>
